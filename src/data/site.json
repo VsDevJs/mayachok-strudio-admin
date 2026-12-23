@@ -1,0 +1,27 @@
+{
+  "name": "Маячок",
+  "tagline": "детская студия развития",
+  "city": "Москва",
+  "district": "Новокосино",
+  "address": "Москва, Новокосино, ул. Николая Старостина, 6",
+  "addressShort": "ул. Николая Старостина, 6",
+  "metro": "м. Новокосино",
+  "walkFromMetro": "15 минут пешком",
+  "phone": "+7 (910) 502-50-21",
+  "phoneHref": "tel:+79105025021",
+  "email": "mayachok.kids@yandex.ru",
+  "telegram": "https://t.me/+qqn97VnsTYo0ZDUy",
+  "telegramLabel": "наш канал",
+  "telegramBot": "https://t.me/mayachok_studio_bot",
+  "vk": "https://vk.ru/club243710594",
+  "instagram": "https://www.instagram.com/mayachokkids_?dmpr=MXZzYjdyN3hkZHdjNg%3D%3D&utm_source=q",
+  "mapWidget": "https://yandex.ru/map-widget/v1/?z=16&ol=biz&oid=189856840676",
+  "mapLink": "https://yandex.ru/maps/org/mayachok/189856840676?si=gbc95fbntxk7ge0ag7zc5wxe18",
+  "directionsLink": "https://yandex.ru/maps/?rtext=~55.73053,37.851703&rtt=auto",
+  "hoursNote": "После 19:00 — по договорённости",
+  "hours": [
+    { "days": "Понедельник — пятница", "time": "09:00 — 19:00" },
+    { "days": "Суббота", "time": "по записи" },
+    { "days": "Воскресенье", "time": "по записи" }
+  ]
+}

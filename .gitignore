@@ -1,0 +1,35 @@
+# Зависимости и сборка
+node_modules/
+dist/
+
+# Админка: настройки и служебные файлы создаются на сервере
+public/admin/data/config.php
+public/admin/data/state.json
+public/admin/data/content.lock
+public/admin/data/categories.lock
+public/admin/data/*.tmp-*
+public/data/backups/*.json
+public/data/*.tmp-*
+public/private/logs/social.log
+public/video/blog/
+public/img/blog/
+!public/img/blog/.gitkeep
+!public/video/blog/.gitkeep
+
+# Локальные файлы
+.DS_Store
+
+# Подписчики и журнал писем (создаются на сервере)
+public/private/data/subscribers.json
+public/private/data/*.tmp-*
+public/private/data/backups/
+public/private/config/*.tmp-*
+public/admin/data/config.php.tmp-*
+public/private/logs/mail.log
+public/private/logs/*.tmp-*
+
+# Загруженные товары
+public/img/shop/*
+!public/img/shop/.gitkeep
+public/video/shop/*
+!public/video/shop/.gitkeep

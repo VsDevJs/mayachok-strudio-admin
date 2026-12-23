@@ -1,0 +1,16 @@
+# Админка «Маячка»: закрываем служебные файлы от прямого доступа.
+Options -Indexes
+
+<IfModule mod_authz_core.c>
+  <FilesMatch "\.(md|txt|json|lock|log)$">
+    Require all denied
+  </FilesMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+  <FilesMatch "\.(md|txt|json|lock|log)$">
+    Order allow,deny
+    Deny from all
+  </FilesMatch>
+</IfModule>
+
+# После настройки удалите setup.php с сервера.

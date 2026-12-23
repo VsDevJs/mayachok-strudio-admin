@@ -1,0 +1,52 @@
+{
+  "album_filters": [
+    {
+      "id": "all",
+      "label": "Все"
+    },
+    {
+      "id": "mama-i-malysh",
+      "label": "мама и малыш"
+    },
+    {
+      "id": "mini-sad",
+      "label": "мини-сад"
+    },
+    {
+      "id": "fortepiano",
+      "label": "фортепиано"
+    }
+  ],
+  "news_categories": [
+    {
+      "id": "all",
+      "label": "Все"
+    },
+    {
+      "id": "important",
+      "label": "Важное"
+    },
+    {
+      "id": "holidays",
+      "label": "Праздники"
+    },
+    {
+      "id": "classes",
+      "label": "Занятия"
+    }
+  ],
+  "shop_categories": [
+    {
+      "id": "toys",
+      "label": "Игрушки"
+    },
+    {
+      "id": "materials",
+      "label": "Материалы"
+    },
+    {
+      "id": "crafts",
+      "label": "Поделки"
+    }
+  ]
+}

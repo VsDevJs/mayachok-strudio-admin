@@ -1,0 +1,42 @@
+{
+  "categories": [
+    { "id": "toys", "label": "Игрушки" },
+    { "id": "materials", "label": "Материалы" },
+    { "id": "crafts", "label": "Поделки" }
+  ],
+  "products": [
+    {
+      "id": "sensory-box",
+      "title": "Сенсорная коробочка «Животные»",
+      "description": "<p>Развивающая сенсорная коробочка для самых маленьких: тактильные материалы, фигурки животных и задания для развития мелкой моторики.</p>",
+      "price": 1500,
+      "old_price": 2000,
+      "category": "toys",
+      "photos": [],
+      "video": "",
+      "published": false
+    },
+    {
+      "id": "wooden-constructor",
+      "title": "Деревянный конструктор",
+      "description": "<p>Набор из натурального дерева для развития пространственного мышления и воображения.</p>",
+      "price": 1500,
+      "old_price": 2000,
+      "category": "toys",
+      "photos": [],
+      "video": "",
+      "published": false
+    },
+    {
+      "id": "speech-puzzle",
+      "title": "Паззл на развитие речи",
+      "description": "<p>Паззл для занятий по развитию речи: картинки, слова и простые игровые задания.</p>",
+      "price": 800,
+      "old_price": 0,
+      "category": "crafts",
+      "photos": [],
+      "video": "",
+      "published": false
+    }
+  ]
+}

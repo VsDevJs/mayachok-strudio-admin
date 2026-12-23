@@ -1,0 +1,15 @@
+# Из data/ из браузера отдаём только публичные JSON (их читает сайт).
+# blog.json (черновики), shop-бэкапы и backups/ закрыты; админка работает с ними по файловой системе.
+<IfModule mod_authz_core.c>
+  Require all denied
+  <FilesMatch "^(content|categories|shop)\.json$">
+    Require all granted
+  </FilesMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+  Order deny,allow
+  Deny from all
+  <FilesMatch "^(content|categories|shop)\.json$">
+    Allow from all
+  </FilesMatch>
+</IfModule>
